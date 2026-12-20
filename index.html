@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071426">
+  <title>My Best Friend 💙</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="stars" id="stars"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <!-- شاشة الدخول -->
+  <section class="login-screen" id="loginScreen">
+    <div class="login-card">
+      <div class="moon">✦</div>
+      <p class="small-title">A SPECIAL MESSAGE FOR YOU</p>
+      <h1>جاهز؟</h1>
+      <p class="login-description">
+        في حاجة حلوة مستنياك جوا...
+        بس الأول قولي كلمة السر 💙
+      </p>
+
+      <input
+        type="password"
+        id="passwordInput"
+        placeholder="اكتب كلمة السر هنا"
+        autocomplete="off"
+      >
+
+      <button id="enterButton">ادخل وشوف المفاجأة</button>
+      <p class="error" id="loginError"></p>
+      <span class="bottom-note">Made with love & friendship</span>
+    </div>
+  </section>
+
+  <!-- المحتوى الرئيسي -->
+  <main id="mainContent" class="hidden">
+
+    <header class="hero">
+      <div class="hero-glow"></div>
+      <div class="hero-orbit orbit-one"></div>
+      <div class="hero-orbit orbit-two"></div>
+
+      <p class="hero-label">TO MY BEST FRIEND</p>
+      <div class="hero-star">✦</div>
+
+      <h1>مش كل الناس<br><span>بتتعوض</span></h1>
+
+      <p class="hero-subtitle">
+        وفي ناس وجودها في حياتنا لوحده حكاية 💙
+      </p>
+
+      <button class="scroll-button" id="startButton">
+        انزل واقرأ رسالتك <span>↓</span>
+      </button>
+
+      <div class="scroll-hint">SCROLL TO DISCOVER</div>
+    </header>
+
+    <section class="message-section reveal">
+      <div class="section-number">01 — FRIENDSHIP</div>
+
+      <div class="message-card">
+        <span class="quote-mark">“</span>
+        <div class="card-glow"></div>
+        <h2>عارف يا صاحبي؟</h2>
+        <p class="typing-text" data-message="messageOne"></p>
+      </div>
+    </section>
+
+    <section class="photo-section reveal">
+      <div class="section-number">02 — A SPECIAL PERSON</div>
+      <h2>الصورة دي ليها حكاية 💙</h2>
+
+      <div class="photo-frame">
+        <div class="photo-shine"></div>
+        <img src="friend.webp" alt="صاحبي" id="friendPhoto">
+        <div class="photo-caption">
+          <span>مش مجرد صاحب...</span>
+          <strong>ده أخ اختارته الأيام</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="message-section reveal">
+      <div class="section-number">03 — REAL FRIENDSHIP</div>
+
+      <div class="message-card">
+        <span class="quote-mark">“</span>
+        <div class="card-glow"></div>
+        <h2>الجدعنة مش كلام</h2>
+        <p class="typing-text" data-message="messageTwo"></p>
+      </div>
+    </section>
+
+    <section class="message-section reveal">
+      <div class="section-number">04 — ALWAYS THERE</div>
+
+      <div class="message-card blue-card">
+        <span class="quote-mark">“</span>
+        <div class="card-glow"></div>
+        <h2>خليك فاكر دايمًا</h2>
+        <p class="typing-text" data-message="messageThree"></p>
+      </div>
+    </section>
+
+    <!-- المفاجأة والجواب السري -->
+    <section class="secret-section reveal">
+      <div class="section-number">05 — A LITTLE SURPRISE</div>
+
+      <h2>لسه في حاجة مستخبية ليك...</h2>
+      <p>رسالة أخيرة، بس المرة دي لازم تفتحها بنفسك.</p>
+
+      <button class="envelope" id="secretButton" type="button">
+        <span class="envelope-visual">
+          <span class="envelope-back"></span>
+          <span class="envelope-paper">💌</span>
+          <span class="envelope-front"></span>
+          <span class="envelope-flap"></span>
+          <span class="envelope-heart">♥</span>
+        </span>
+        <span class="envelope-label">افتح جوابك السري</span>
+        <span class="envelope-hint">اضغط هنا عشان تفتح المفاجأة</span>
+      </button>
+
+      <div class="secret-letter hidden" id="secretLetter">
+        <div class="letter-decoration">✦</div>
+        <div class="letter-topline">A LETTER FROM THE HEART</div>
+        <h3>من قلبي ليك 💙</h3>
+        <p class="typing-text" data-message="messageFinal"></p>
+        <span class="letter-signature">صاحبك دايمًا</span>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-star">✦</div>
+      <h2>الصحاب رزق...</h2>
+      <p>وأنت من أجمل الأرزاق 💙</p>
+      <span>MY BEST FRIEND — FOREVER</span>
+    </footer>
+
+  </main>
+
+  <!-- مشغل الموسيقى -->
+  <div class="music-player" id="musicPlayer">
+    <audio id="backgroundMusic" src="music.mp3" preload="metadata"></audio>
+
+    <button id="musicButton" type="button" aria-label="تشغيل الموسيقى">
+      ▶
+    </button>
+
+    <div class="music-info">
+      <strong>صحبي يا صحبي</strong>
+      <span>أغنية مخصوصة للمناسبة 🎵</span>
+    </div>
+
+    <div class="music-bars">
+      <i></i><i></i><i></i><i></i>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
